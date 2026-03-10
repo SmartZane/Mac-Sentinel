@@ -1,17 +1,18 @@
-//
-//  mac_sentinelApp.swift
-//  mac_sentinel
-//
-//  Created by 申震 on 2026/3/4.
-//
-
 import SwiftUI
 
 @main
 struct mac_sentinelApp: App {
+    @NSApplicationDelegateAdaptor(AppDelegate.self) private var appDelegate
+    @StateObject private var coordinator = AppCoordinator()
+
     var body: some Scene {
-        WindowGroup {
-            ContentView()
+        MenuBarExtra("哨兵", systemImage: coordinator.menuBarIconName) {
+            MenuBarView(coordinator: coordinator)
+        }
+        .menuBarExtraStyle(.menu)
+
+        Settings {
+            EmptyView()
         }
     }
 }

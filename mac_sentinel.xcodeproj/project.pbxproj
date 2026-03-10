@@ -24,7 +24,7 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		9287ACE22F5841E400BF25BA /* mac_sentinel.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = mac_sentinel.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		9287ACE22F5841E400BF25BA /* Mac Sentinel.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Mac Sentinel.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		9287ACEF2F5841E800BF25BA /* mac_sentinelTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = mac_sentinelTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		9287ACF92F5841E800BF25BA /* mac_sentinelUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = mac_sentinelUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -85,7 +85,7 @@
 		9287ACE32F5841E400BF25BA /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				9287ACE22F5841E400BF25BA /* mac_sentinel.app */,
+				9287ACE22F5841E400BF25BA /* Mac Sentinel.app */,
 				9287ACEF2F5841E800BF25BA /* mac_sentinelTests.xctest */,
 				9287ACF92F5841E800BF25BA /* mac_sentinelUITests.xctest */,
 			);
@@ -114,7 +114,7 @@
 			packageProductDependencies = (
 			);
 			productName = mac_sentinel;
-			productReference = 9287ACE22F5841E400BF25BA /* mac_sentinel.app */;
+			productReference = 9287ACE22F5841E400BF25BA /* Mac Sentinel.app */;
 			productType = "com.apple.product-type.application";
 		};
 		9287ACEE2F5841E800BF25BA /* mac_sentinelTests */ = {
@@ -394,6 +394,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = mac_sentinel/mac_sentinel.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
@@ -401,20 +402,23 @@
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_PREVIEWS = YES;
-				ENABLE_USER_SELECTED_FILES = readonly;
+				ENABLE_USER_SELECTED_FILES = readwrite;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Mac Sentinel";
+				INFOPLIST_KEY_CFBundleName = "Mac Sentinel";
+				INFOPLIST_KEY_NSCameraUsageDescription = "用于锁屏后移动侦测与事件录像。";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "用于事件录像时同步录制环境声音。";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "com.shenzhen.mac-sentinel";
-				PRODUCT_NAME = "$(TARGET_NAME)";
+				PRODUCT_NAME = "Mac Sentinel";
 				REGISTER_APP_GROUPS = YES;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
@@ -426,6 +430,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = mac_sentinel/mac_sentinel.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
@@ -433,20 +438,23 @@
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_PREVIEWS = YES;
-				ENABLE_USER_SELECTED_FILES = readonly;
+				ENABLE_USER_SELECTED_FILES = readwrite;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Mac Sentinel";
+				INFOPLIST_KEY_CFBundleName = "Mac Sentinel";
+				INFOPLIST_KEY_NSCameraUsageDescription = "用于锁屏后移动侦测与事件录像。";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "用于事件录像时同步录制环境声音。";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "com.shenzhen.mac-sentinel";
-				PRODUCT_NAME = "$(TARGET_NAME)";
+				PRODUCT_NAME = "Mac Sentinel";
 				REGISTER_APP_GROUPS = YES;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
@@ -470,7 +478,7 @@
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/mac_sentinel.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/mac_sentinel";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Mac Sentinel.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Mac Sentinel";
 			};
 			name = Debug;
 		};
@@ -491,7 +499,7 @@
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/mac_sentinel.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/mac_sentinel";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Mac Sentinel.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Mac Sentinel";
 			};
 			name = Release;
 		};
